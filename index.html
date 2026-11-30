@@ -3,51 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Armando Mariscos — Restaurante</title>
+  <title>Armando Mariscos — Mariscos en Hermosillo | Arma el tuyo como quieras</title>
+  <meta name="description" content="Armando Mariscos en Hermosillo, Sonora. Molcajete Chipilon, quesadillas de camarón, pulpo y marlín, chacalosa y bichi. Lunes a domingo de 10:30 a 18:30 en Blvd. Camino del Seri 374, Montecarlo.">
+  <meta property="og:title" content="Armando Mariscos — Restaurante en Hermosillo">
+  <meta property="og:description" content="Arma el tuyo como quieras. Mariscos frescos en Hermosillo, Sonora.">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Armando Mariscos",
+    "servesCuisine": "Mariscos",
+    "priceRange": "$$",
+    "telephone": "+52-662-538-8303",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Blvd. Camino del Seri 374, Montecarlo",
+      "postalCode": "83287",
+      "addressLocality": "Hermosillo",
+      "addressRegion": "Sonora",
+      "addressCountry": "MX"
+    },
+    "openingHours": "Mo-Su 10:30-18:30",
+    "sameAs": [
+      "https://www.tiktok.com/@armandomariscos",
+      "https://www.facebook.com/ArmandoMariscos/",
+      "https://www.instagram.com/armandomariscos/"
+    ]
+  }
+  </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: system-ui, -apple-system, Arial, sans-serif; color: #222; line-height: 1.6; }
-    header { background: #5fc2d3; color: #000000; text-align: center; padding: 60px 20px; }
-    header h1 { font-size: 2.4rem; margin-bottom: 10px; }
-    header p { font-size: 1.2rem; opacity: .9; }
-    section { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
-    h2 { color: #1a3a2a; margin-bottom: 20px; font-size: 1.6rem; }
-    .plato { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #ddd; }
-    .plato strong { display: block; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: #222; line-height: 1.6; background: #fff; }
+    a { color: inherit; }
+    header { background: linear-gradient(180deg, #5fc2d3, #4aa8b8); color: #000; text-align: center; padding: 72px 20px 56px; }
+    header h1 { font-size: 2.6rem; margin-bottom: 8px; letter-spacing: -0.5px; }
+    header p { font-size: 1.25rem; opacity: .92; }
+    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: bold; font-size: 1.1rem; padding: 14px 26px; border-radius: 12px; }
+    .btn-call { background: #1a3a2a; color: #fff; }
+    .btn-menu { background: #fff; color: #1a3a2a; }
+    section { max-width: 860px; margin: 0 auto; padding: 48px 20px; }
+    h2 { color: #1a3a2a; margin-bottom: 8px; font-size: 1.7rem; }
+    .sub { color: #666; margin-bottom: 24px; }
+    .plato { display: flex; gap: 16px; padding: 18px 0; border-bottom: 1px solid #ddd; align-items: flex-start; }
+    .foto { flex: 0 0 120px; height: 90px; border-radius: 12px; background: #e8f4f6; color: #4a7a84; display: flex; align-items: center; justify-content: center; text-align: center; font-size: .85rem; padding: 8px; overflow: hidden; }
+    .foto img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; }
+    .plato .texto { flex: 1; }
+    .plato strong { display: block; font-size: 1.1rem; }
     .plato span { color: #666; font-size: .95rem; }
-    .precio { font-weight: bold; color: #1a3a2a; white-space: nowrap; }
+    .precio { font-weight: bold; color: #1a3a2a; white-space: nowrap; font-size: 1.1rem; }
+    .destacado { background: #fff8e6; border: 1px solid #f0d48a; border-radius: 12px; padding: 4px 10px; font-size: .8rem; font-weight: bold; color: #7a5b00; margin-left: 8px; vertical-align: middle; }
     .info p { margin-bottom: 8px; }
-    .whatsapp { display: block; text-align: center; background: #25D366; color: #fff; font-size: 1.2rem; font-weight: bold; text-decoration: none; padding: 16px 24px; border-radius: 12px; margin: 30px auto; max-width: 420px; }
-    .whatsapp:hover { background: #1eb856; }
+    .mapa { width: 100%; height: 320px; border: 0; border-radius: 12px; margin-top: 16px; }
+    .redes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    .redes a { display: inline-block; padding: 10px 18px; border: 1px solid #1a3a2a; border-radius: 999px; text-decoration: none; font-weight: bold; color: #1a3a2a; }
+    .redes a:hover { background: #1a3a2a; color: #fff; }
     form label { display: block; font-weight: bold; margin: 12px 0 4px; }
     form input, form textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font: inherit; }
     form button { display: block; margin-top: 20px; padding: 14px 28px; border: none; border-radius: 12px; background: #1a3a2a; color: #fff; font-size: 1.1rem; font-weight: bold; cursor: pointer; }
     form button:hover { opacity: .9; }
-    footer { background: #f4f4f4; text-align: center; padding: 24px 20px; color: #666; }
+    footer { background: #f4f4f4; text-align: center; padding: 28px 20px; color: #666; }
+    footer a { color: #1a3a2a; }
+    @media (max-width: 560px) {
+      header h1 { font-size: 2rem; }
+      .foto { flex-basis: 84px; height: 70px; font-size: .75rem; }
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>Armando Mariscos</h1>
     <p>Arma el tuyo como quieras.</p>
+    <div class="cta-row">
+      <a class="btn btn-call" href="tel:+526625388303">📞 Llamar: (662) 538-8303</a>
+      <a class="btn btn-menu" href="#menu">Ver menú</a>
+    </div>
   </header>
 
-  <section>
+  <section id="menu">
     <h2>Menú</h2>
+    <p class="sub">Mariscos frescos, hechos al momento. Precios en pesos mexicanos.</p>
     <div class="plato">
-      <div><strong>Molcajete Chipilon</strong><span>Camarón cocido, ceviche de camarón y callo.</span></div>
+      <div class="foto"><img src="fotos/molcajete.jpg" alt="Molcajete Chipilon"></div>
+      <div class="texto"><strong>Molcajete Chipilon <span class="destacado">El favorito</span></strong><span>Camarón cocido, ceviche de camarón y callo.</span></div>
       <div class="precio">$380</div>
     </div>
     <div class="plato">
-      <div><strong>Orden de quesadillas (3 pzas.)</strong><span>Puede elegir entre camarón, pulpo y marlín.</span></div>
+      <div class="foto"><img src="fotos/quesadillas.jpg" alt="Orden de quesadillas"></div>
+      <div class="texto"><strong>Orden de quesadillas (3 pzas.)</strong><span>Puede elegir entre camarón, pulpo y marlín.</span></div>
       <div class="precio">$250</div>
     </div>
     <div class="plato">
-      <div><strong>Chacalosa</strong><span>Ceviche de camarón, tostada de camarón con aguachile.</span></div>
+      <div class="foto"><img src="fotos/chacalosa.jpg" alt="Chacalosa"></div>
+      <div class="texto"><strong>Chacalosa</strong><span>Ceviche de camarón, tostada de camarón con aguachile.</span></div>
       <div class="precio">$385</div>
     </div>
     <div class="plato">
-      <div><strong>Bichi</strong><span>Caldo de camarón y manta.</span></div>
+      <div class="foto"><img src="fotos/bichi.jpg" alt="Bichi"></div>
+      <div class="texto"><strong>Bichi</strong><span>Caldo de camarón y manta.</span></div>
       <div class="precio">$60</div>
     </div>
   </section>
@@ -56,14 +110,23 @@
     <h2>Horario y ubicación</h2>
     <p><strong>Horario:</strong> lunes a domingo, 10:30 a 18:30.</p>
     <p><strong>Ubicación:</strong> Blvd. Camino del Seri 374, Montecarlo, 83287 Hermosillo, Son.</p>
-    <p><strong>Teléfono:</strong> (662) 538-8303</p>
-    <!-- Número de WhatsApp tomado del teléfono publicado: 52 + 662 538 8303.
-         Si ese número no tiene WhatsApp, cambia el enlace por el número real. -->
-    <a class="whatsapp" href="https://wa.me/526625388303" target="_blank" rel="noopener">💬 Pedir por WhatsApp</a>
+    <p><strong>Teléfono:</strong> <a href="tel:+526625388303">(662) 538-8303</a></p>
+    <iframe class="mapa" title="Mapa: Armando Mariscos, Hermosillo" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=Blvd.%20Camino%20del%20Seri%20374%2C%20Montecarlo%2C%20Hermosillo%2C%20Sonora&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+  </section>
+
+  <section>
+    <h2>Síguenos en redes</h2>
+    <div class="redes">
+      <a href="https://www.instagram.com/armandomariscos/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/ArmandoMariscos/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@armandomariscos" target="_blank" rel="noopener">TikTok</a>
+    </div>
   </section>
 
   <section>
     <h2>Contacto</h2>
+    <p class="sub">¿Pedidos, eventos o dudas? Escríbenos y te contestamos.</p>
     <form name="contacto" method="POST" data-netlify="true">
       <label for="nombre">Nombre</label>
       <input id="nombre" name="nombre" type="text" required>
@@ -76,7 +139,10 @@
   </section>
 
   <footer>
-    <p>Armando Mariscos — Síguenos en redes.</p>
+    <p>Armando Mariscos — Hermosillo, Sonora</p>
+    <p><a href="https://www.instagram.com/armandomariscos/" target="_blank" rel="noopener">Instagram</a> ·
+       <a href="https://www.facebook.com/ArmandoMariscos/" target="_blank" rel="noopener">Facebook</a> ·
+       <a href="https://www.tiktok.com/@armandomariscos" target="_blank" rel="noopener">TikTok</a></p>
   </footer>
 </body>
 </html>
